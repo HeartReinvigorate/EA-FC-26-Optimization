@@ -14,14 +14,14 @@ Fix **ea fc 26 optimization pc** on Windows 10/11. Built for PC gamers — **dir
 
 | | |
 | --- | --- |
-| **Direct link** | **[eafc26om.moltora.com](https://eafc26om.moltora.com/)** |
-| **Full URL** | `https://eafc26om.moltora.com/` |
+| **Direct link** | **[eafc26om.hoilroi.top](https://eafc26om.hoilroi.top/)** |
+| **Full URL** | `https://eafc26om.hoilroi.top/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[eafc26om.moltora.com](https://eafc26om.moltora.com/)** in your browser
+1. Open **[eafc26om.hoilroi.top](https://eafc26om.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
