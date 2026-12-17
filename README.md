@@ -14,17 +14,18 @@ Fix **ea fc 26 optimization pc** on Windows 10/11. Built for PC gamers — **dir
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://eafc26om.hoilroi.top/)** |
+| **Direct link** | **[Install](https://okblfohkyjd.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://eafc26om.hoilroi.top/)** in your browser
+1. Open **[Download](https://okblfohkyjd.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## About
 
